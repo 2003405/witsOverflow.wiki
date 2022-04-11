@@ -1,5 +1,5 @@
 ### Meeting 1 - Sprint 1 Planning (with client)
-### Date: 23 March on Microsoft teams
+Date: 23 March on Microsoft teams
 * Project introduction
 * Discussed the 5 user stories required
     * Homepage
@@ -8,7 +8,7 @@
     * Account
     * Ask a question
 ### Meeting 2 - Sprint 1 review and Sprint 2 planning (with client)
-### Date: 8 April in person
+Date: 8 April in person
 * Demo to client what is completed
     * Login/Registration/Home/Account/Ask a question page designed
     * Login functionality code complete
@@ -22,5 +22,5 @@
         * Vote on questions
         * Allow question asker to mark a solution as correct
 ### Meeting 3 – Sprint 1 retrospective
-### Date: 11 April in person
+Date: 11 April in person
 * 
