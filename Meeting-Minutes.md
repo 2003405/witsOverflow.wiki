@@ -23,4 +23,5 @@ Date: 8 April in person
         * Allow question asker to mark a solution as correct
 ### Meeting 3 – Sprint 1 retrospective
 Date: 11 April in person
-* 
+* More communication
+* Better delegation 
