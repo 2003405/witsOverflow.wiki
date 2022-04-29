@@ -6,6 +6,6 @@
 * [Meeting Minutes](https://github.com/2003405/witsOverflow/wiki/Meeting-Minutes-Sprint-1)
 
 **Sprint 2**
-* [Requirements Analysis (User stories)](https://github.com/2003405/witsOverflow/wiki/Requirements-Analysis-Sprint-2)
+* [Requirements Analysis](https://github.com/2003405/witsOverflow/wiki/Requirements-Analysis-Sprint-2)
 * [Software Architecture and Design](https://github.com/2003405/witsOverflow/wiki/Software-Architecture-and-Design-Sprint-2)
 * [Meeting Minutes](https://github.com/2003405/witsOverflow/wiki/Meeting-Minutes-Sprint-2)
