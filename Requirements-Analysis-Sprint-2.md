@@ -30,7 +30,7 @@
     * Given I am a registered user, when I successfully login and navigate to the "View All" page, then I can see all the questions asked by other users.
 * As a registered user, I can answer questions to help other users.
     * Given I am a registered user, when I successfully login and navigate to the "View All" page, then I can see all the questions asked by other users and respond to the questions.
-* Tasks: Add correct navigation buttons, design and code page for viewing and answering questions asked by other users, be able to successfully respond to a question asked by another user.
+* Tasks: Add correct navigation buttons, design and code "View All" page (the user will be able to see all the questions and answers posted on the website and will be able to click a small "reply button" on a question, to post their answer), be able to successfully respond to a question asked by another user.
 ### Account details
 * As a registered user, I can edit my account profile details (Display Name, Full Name, Phone Number, Display Picture, and Password) and click the “Save changes” button, in order to update outdated or incorrect information.
     * Given that the user is signed in and on the account page, when the user edits their details and clicks the “Save changes” button, then their account details should be updated.
