@@ -1,4 +1,4 @@
-### Functional requirements
+## Functional requirements
 * Registration – the user should be able to fill in the required information and be added into the database.
 * Login – after successfully registering, the user should be able to login as a general user or a moderator.
 * Manage profile – the user should be able to change their personal information such as username or profile picture.
@@ -8,14 +8,13 @@
 * Moderate – the moderators should be able to moderate questions and answers.
 * Achievements – the user should be able to earn achievements for participating in the forum.
 * Logout – the user should be able to successfully log out once they are done.
-### Non-functional requirements
+## Non-functional requirements
 * The system should be user-friendly, simple, and easy to understand.
 * The system should be secure.
 * The system should be reliable, no bugs, crashing, etc.
 * The system should work smoothly and not be affected when the number of users increase.
-### Use Cases
+## Use Cases
 * Login/Register
-* Manage profile
 * Ask/answer questions
 * Comment on questions and answers
 * Vote on questions and answers
@@ -25,5 +24,30 @@
 * Edit personal details: Display Name, Full Name, Phone Number, Password, Display Picture
 * Delete Account
 * Logout
-### User Stories with Acceptance Tests and Tasks
-*
+## User Stories with Acceptance Tests and Tasks
+### View and Answer questions
+* As a registered user, I can view all the questions asked to see what help other users need.
+    * Given I am a registered user, when I successfully login and navigate to the "View All" page, then I can see all the questions asked by other users.
+* As a registered user, I can answer questions to help other users.
+    * Given I am a registered user, when I successfully login and navigate to the "View All" page, then I can see all the questions asked by other users and respond to the questions.
+* Tasks: Add correct navigation buttons, design and code page for viewing and answering questions asked by other users, be able to successfully respond to a question asked by another user.
+### Account details
+* As a registered user, I can edit my account profile details (Display Name, Full Name, Phone Number, Display Picture, and Password) and click the “Save changes” button, in order to update outdated or incorrect information.
+    * Given that the user is signed in and on the account page, when the user edits their details and clicks the “Save changes” button, then their account details should be updated.
+* As a registered user, I can delete my account in order to remove my account from the Wits Overflow database.
+    * Given that the user is signed in and on the account page, when the user clicks the “Delete Account” button, then their account should be deleted from the Wits Overflow database.
+* Tasks: Code for editing user's information, user must be able to delete their account but their questions/answers must remain on the website.
+### Tags
+* As a registered user, I can use the search bar or click on a "tag" that will filter the questions to provide me with only what I am looking for.
+    * Given I am a registered user, when I use the search bar or click on a tag, then the questions will be filtered and I will be provided with only the information I am looking for.
+* Tasks: Code search bar and tags to allow filtering of questions.
+### Vote
+* As a registered user, I can upvote or downvote a question to show my opinion.
+    * Given I am a registered user, when I successfully login and navigate to a question then I can upvote or downvote the question.
+* As a registered user, I can upvote or downvote an answer to let other users know if I found the answer helpful.
+    * Given I am a registered user, when I successfully login and navigate to an answer then I can upvote or downvote an answer to let other users know if I found the answer helpful.
+* Tasks: code upvote and downvote.
+### Mark an answer as correct
+* As a registered user who asked a question, I can mark an answer, to my question, as correct to show that I found the response helpful.
+    * Given I am a registered user, when I successfully login, navigate to my question and find a helpful response then I can mark the answer as correct.
+* Tasks: Code for marking an answer as correct.
