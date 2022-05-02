@@ -1,3 +1,5 @@
+* [Meeting minutes]()
+
 **Sprint 1**
 * [Introduction](https://github.com/2003405/witsOverflow/wiki)
 * [Requirements Analysis](https://github.com/2003405/witsOverflow/wiki/Requirements-Analysis-Sprint-1)
