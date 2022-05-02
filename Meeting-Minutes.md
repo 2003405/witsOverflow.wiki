@@ -1,3 +1,5 @@
+### Backlog Refinement
+https://trello.com/b/NgRudP2C/design-sprint
 ### Meeting 1 - Sprint 1 Planning (with client)
 Date: 23 March on Microsoft teams
 * Project introduction
@@ -25,3 +27,7 @@ Date: 8 April in person
 Date: 11 April in person
 * More communication
 * Better delegation 
+### Meeting 4 - Sprint 2 review and Sprint 3 planning (with client)
+Date:
+### Meeting 5 - Sprint 2 retrospective
+Date:
