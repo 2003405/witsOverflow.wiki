@@ -16,7 +16,7 @@
 ## Use Cases
 * Login/Register
 * Ask/answer questions
-* Comment on questions and answers
+* Filter using search bar/tags
 * Vote on questions and answers
 * Mark answers as correct (User asking question)
 * Moderate questions and answers (Moderator)
